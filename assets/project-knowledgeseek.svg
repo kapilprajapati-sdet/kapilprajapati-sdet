@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 330" role="img" aria-label="KnowledgeSeek: notes, books and exam papers for students"><style>.bk{animation:bk 7s infinite both}@keyframes bk{0%{transform:translateY(-190px);opacity:0}7%{transform:translateY(4px);opacity:1}10%,82%{transform:none;opacity:1}88%,100%{transform:none;opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><clipPath id="k"><rect width="600" height="330" rx="18"/></clipPath><g clip-path="url(#k)"><rect width="600" height="330" fill="#0B1E36"/><rect width="600" height="212" fill="#13304F"/>
+<g class="bk" style="animation-delay:0.00s"><rect x="70" y="50" width="34" height="130" rx="4" fill="#7DD3FC"/><path d="M78 70h18M78 78h18" stroke="#0B1E36" stroke-width="3"/></g>
+<g class="bk" style="animation-delay:0.18s"><rect x="112" y="68" width="42" height="112" rx="4" fill="#4ADE80"/><path d="M120 88h26M120 96h26" stroke="#0B1E36" stroke-width="3"/></g>
+<g class="bk" style="animation-delay:0.36s"><rect x="162" y="42" width="30" height="138" rx="4" fill="#FBBF24"/><path d="M170 62h14M170 70h14" stroke="#0B1E36" stroke-width="3"/></g>
+<g class="bk" style="animation-delay:0.54s"><rect x="200" y="60" width="46" height="120" rx="4" fill="#F472B6"/><path d="M208 80h30M208 88h30" stroke="#0B1E36" stroke-width="3"/></g>
+<g class="bk" style="animation-delay:0.72s"><rect x="254" y="46" width="36" height="134" rx="4" fill="#7DD3FC"/><path d="M262 66h20M262 74h20" stroke="#0B1E36" stroke-width="3"/></g>
+<g class="bk" style="animation-delay:0.90s"><rect x="298" y="72" width="40" height="108" rx="4" fill="#4ADE80"/><path d="M306 92h24M306 100h24" stroke="#0B1E36" stroke-width="3"/></g>
+<g class="bk" style="animation-delay:1.08s"><rect x="346" y="50" width="32" height="130" rx="4" fill="#FBBF24"/><path d="M354 70h16M354 78h16" stroke="#0B1E36" stroke-width="3"/></g>
+<g class="bk" style="animation-delay:1.26s"><rect x="386" y="62" width="44" height="118" rx="4" fill="#F472B6"/><path d="M394 82h28M394 90h28" stroke="#0B1E36" stroke-width="3"/></g>
+<g class="bk" style="animation-delay:1.44s"><rect x="438" y="44" width="36" height="136" rx="4" fill="#7DD3FC"/><path d="M446 64h20M446 72h20" stroke="#0B1E36" stroke-width="3"/></g>
+<g class="bk" style="animation-delay:1.62s"><rect x="482" y="66" width="42" height="114" rx="4" fill="#4ADE80"/><path d="M490 86h26M490 94h26" stroke="#0B1E36" stroke-width="3"/></g>
+<rect x="44" y="180" width="512" height="10" rx="5" fill="#A9C4DE"/>
+<rect y="212" width="600" height="118" fill="#0B1E36"/>
+<text x="30" y="262" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="28" font-weight="700" fill="#FFFFFF" text-anchor="start" >KnowledgeSeek</text>
+<text x="30" y="298" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="20" font-weight="400" fill="#A9C4DE" text-anchor="start" >PHP, CodeIgniter, SQL</text></g></svg>

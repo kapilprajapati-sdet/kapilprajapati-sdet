@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 330" role="img" aria-label="Weather App: live weather and a daily forecast"><style>.sun{transform-origin:190px 92px;animation:su 16s linear infinite}@keyframes su{to{transform:rotate(360deg)}}.cl{animation:cl 6s ease-in-out infinite}@keyframes cl{50%{transform:translateX(12px)}}.rn{animation:rn 1.4s linear infinite both}@keyframes rn{0%{opacity:0;transform:none}30%{opacity:1}100%{opacity:0;transform:translate(-8px,24px)}}.br{transform-box:fill-box;transform-origin:50% 100%;animation:br 4s ease-in-out infinite}@keyframes br{50%{transform:scaleY(.72)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><clipPath id="k"><rect width="600" height="330" rx="18"/></clipPath><g clip-path="url(#k)"><rect width="600" height="330" fill="#0B1E36"/><rect width="600" height="212" fill="#13304F"/>
+<g class="sun"><circle cx="190" cy="92" r="38" fill="#FBBF24"/><path transform="rotate(0 190 92)" d="M190 40v-16" stroke="#FBBF24" stroke-width="7" stroke-linecap="round"/><path transform="rotate(45 190 92)" d="M190 40v-16" stroke="#FBBF24" stroke-width="7" stroke-linecap="round"/><path transform="rotate(90 190 92)" d="M190 40v-16" stroke="#FBBF24" stroke-width="7" stroke-linecap="round"/><path transform="rotate(135 190 92)" d="M190 40v-16" stroke="#FBBF24" stroke-width="7" stroke-linecap="round"/><path transform="rotate(180 190 92)" d="M190 40v-16" stroke="#FBBF24" stroke-width="7" stroke-linecap="round"/><path transform="rotate(225 190 92)" d="M190 40v-16" stroke="#FBBF24" stroke-width="7" stroke-linecap="round"/><path transform="rotate(270 190 92)" d="M190 40v-16" stroke="#FBBF24" stroke-width="7" stroke-linecap="round"/><path transform="rotate(315 190 92)" d="M190 40v-16" stroke="#FBBF24" stroke-width="7" stroke-linecap="round"/></g>
+<g class="cl"><path d="M190 150a30 30 0 0 1 4 -60a42 42 0 0 1 80 -6a34 34 0 0 1 10 66z" fill="#E2E8F0"/></g>
+<path class="rn" style="animation-delay:0.00s" d="M196 160l-6 16" stroke="#7DD3FC" stroke-width="5" stroke-linecap="round"/>
+<path class="rn" style="animation-delay:0.56s" d="M218 160l-6 16" stroke="#7DD3FC" stroke-width="5" stroke-linecap="round"/>
+<path class="rn" style="animation-delay:1.12s" d="M240 160l-6 16" stroke="#7DD3FC" stroke-width="5" stroke-linecap="round"/>
+<path class="rn" style="animation-delay:0.28s" d="M262 160l-6 16" stroke="#7DD3FC" stroke-width="5" stroke-linecap="round"/>
+<path class="rn" style="animation-delay:0.84s" d="M284 160l-6 16" stroke="#7DD3FC" stroke-width="5" stroke-linecap="round"/>
+<rect class="br" style="animation-delay:0.0s" x="370" y="108" width="24" height="62" rx="6" fill="#7DD3FC"/>
+<rect class="br" style="animation-delay:0.25s" x="408" y="86" width="24" height="84" rx="6" fill="#4ADE80"/>
+<rect class="br" style="animation-delay:0.5s" x="446" y="120" width="24" height="50" rx="6" fill="#7DD3FC"/>
+<rect class="br" style="animation-delay:0.75s" x="484" y="74" width="24" height="96" rx="6" fill="#FBBF24"/>
+<rect class="br" style="animation-delay:1.0s" x="522" y="98" width="24" height="72" rx="6" fill="#4ADE80"/>
+<rect y="212" width="600" height="118" fill="#0B1E36"/>
+<text x="30" y="262" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="28" font-weight="700" fill="#FFFFFF" text-anchor="start" >Weather App</text>
+<text x="30" y="298" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="20" font-weight="400" fill="#A9C4DE" text-anchor="start" >JavaScript, OpenWeather API</text></g></svg>
