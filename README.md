@@ -1,48 +1,44 @@
 <div align="center">
 
-<img src="./assets/hero.svg" alt="Kapil Prajapati, SDET and QA automation engineer. Animated map being scanned and checked." width="100%" />
-
-**I build Playwright test suites and test GIS software across web, desktop and server.**
+<img src="./assets/hero.svg" alt="Kapil Prajapati, SDET and QA automation engineer. A drone scans a 3D terrain and each checked point gets a green tick." width="100%" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/kapilprajapati-sdet)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kapilprajapati0403@gmail.com)
-[![SauceDemo suite](https://img.shields.io/badge/See_my_best_project-2EAD33?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kapilprajapati-sdet/saucedemo-playwright-automation)
+[![Write in Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=kapilprajapati0403@gmail.com&su=Hello%20Kapil)
+[![Write in Outlook](https://img.shields.io/badge/Outlook-0078D4?style=for-the-badge)](https://outlook.live.com/mail/0/deeplink/compose?to=kapilprajapati0403@gmail.com&subject=Hello%20Kapil)
+[![Write in your mail app](https://img.shields.io/badge/Mail_app-475569?style=for-the-badge)](mailto:kapilprajapati0403@gmail.com?subject=Hello%20Kapil)
 
-[About](#-about-me) · [What I can do](#-what-i-can-do) · [Projects](#-featured-projects) · [Defects](#-defects-i-found) · [Work](#-experience) · [Skills](#%EF%B8%8F-skills) · [Contact](#-contact)
+[My work](#-what-i-automate-and-test) · [How I test](#-how-i-test) · [Public sample](#-a-sample-you-can-open) · [Skills](#%EF%B8%8F-skills) · [Contact](#-contact)
 
 </div>
 
-## 👋 About me
-
-I'm a **Jr. SDET at GeoWGS84 Corp**, based in Madhya Pradesh, India. I test the LizardTech GIS products and automate the company's web applications.
-
-- 🎭 **Automation:** Playwright with JavaScript, page objects, parallel runs in GitHub Actions
-- 🗺️ **Domain:** raster imagery, MrSID, GeoJSON, Shapefile, OGC services (WMS, WMTS)
-- 🧑‍💻 **Background:** Computer Science and full stack development, so I understand the code I test
-- 🌱 **Learning now:** performance testing with JMeter, and deeper GIS knowledge
+I'm a **Jr. SDET at GeoWGS84 Corp** in Madhya Pradesh, India. I automate web applications and a Chrome extension, and I test GIS software on Windows and Linux.
 
 > [!NOTE]
-> **Open to SDET, QA Automation and GIS QA roles.** The quickest way to reach me is [email](mailto:kapilprajapati0403@gmail.com).
+> **Open to SDET, QA Automation and GIS QA roles.** See [how to reach me](#-contact).
 
-## ⚡ What I can do
+## 🏢 What I automate and test
 
-| Skill | Where I have used it |
-| --- | --- |
-| 🎭 **Build a test framework from zero** | SauceDemo suite: page objects, locators, fixtures and test data in separate layers |
-| 🚀 **Make a suite run in parallel** | GitHub Actions pipeline that plans up to 4 shards and merges the results |
-| 📧 **Report to different readers** | A short daily summary for a manager, and a detailed report with logs, screenshots and videos for testers |
-| 🐞 **Find and prove defects** | 7 defects in SauceDemo, each with its own repeatable test |
-| 🧩 **Test browser extensions** | MrSID Viewer Chrome extension |
-| 🗺️ **Test GIS software** | Raster compression, imagery server, coordinate systems and map projections |
-| 🖥️ **Test from the command line** | GeoExpress regression tests on Linux, compared with approved baselines |
-| 🔌 **Test APIs and data** | REST endpoints in Postman, data checks in SQL |
-| 🤖 **Work with AI tools** | Claude for framework design and test automation |
+<img src="./assets/work-map.svg" alt="Automated: GeoWGS84.AI, UAVSphere, Datastore and the MrSID Viewer Chrome extension. Tested: GeoExpress, Express Server and GeoViewer." width="100%" />
 
-## 🚀 Featured projects
+> [!IMPORTANT]
+> **My most advanced automation is private.** It belongs to my company, so I can't share its code, screens or results. The animations below show how I work, using made-up examples. I'm happy to talk through my approach in an interview.
 
-### 🛒 [SauceDemo Automation Suite](https://github.com/kapilprajapati-sdet/saucedemo-playwright-automation)
+## 🔬 How I test
 
-End-to-end tests for an online shop, from login to the PDF receipt.
+<div align="center">
+
+<img src="./assets/card-browser.svg" alt="Web apps and extensions: a test fills in a form, submits it and ticks off each step" width="49%" />
+<img src="./assets/card-parallel.svg" alt="Parallel runs: 12 tests run one by one, then in 4 shards that finish in a quarter of the time" width="49%" />
+<img src="./assets/card-baseline.svg" alt="Baseline comparison: a new raster is compared with the approved one and a changed area is found" width="49%" />
+<img src="./assets/card-coordinates.svg" alt="Coordinates and projections: a globe unrolls into a flat map while the same point stays marked" width="49%" />
+<img src="./assets/card-api.svg" alt="APIs and data: the status, structure and values of a response are checked" width="49%" />
+<img src="./assets/card-evidence.svg" alt="Proof for every failure: a log, screenshot, video and trace are collected and emailed" width="49%" />
+
+</div>
+
+## 🔓 A sample you can open
+
+I built [**SauceDemo Automation Suite**](https://github.com/kapilprajapati-sdet/saucedemo-playwright-automation) on a public practice shop, so you can read my code and run it yourself.
 
 | Tests | Spec files | Parallel shards | Defects found |
 | :-: | :-: | :-: | :-: |
@@ -50,21 +46,30 @@ End-to-end tests for an online shop, from login to the PDF receipt.
 
 <div align="center">
 <img src="./assets/test-suite.gif" alt="Terminal animation listing the 11 smoke tests, then all 118 tests in 15 spec files" width="90%" />
-<br/><sub>Test names and counts come from the suite's own <code>--list</code> output.</sub>
 </div>
 
-**Features**
-
-- 🎯 **Run only what you need** by priority, area or test ID: `@smoke`, `@p0`, `@checkout`, `SD-TC-007-02`
-- 👀 **Live step bar** in the browser shows the test ID, the current step and a coloured frame around each element
-- 🟡 **"Passed with warning" status** keeps known defects visible without hiding new failures
-- 📹 **Evidence when a test fails:** logs, screenshot, video and Playwright trace
-- 📱 **Four screen sizes**, down to a 390 × 844 phone
-- 📧 **Two automatic emails** after each reported run: a daily summary and a detailed report
-
-**How the pipeline works**
+- 🎯 **Run only what you need** by priority, area or test ID
+- 👀 **Live step bar** shows the current step and frames each element in the browser
+- 🟡 **"Passed with warning"** keeps known defects visible without hiding new failures
+- 📧 **Two emails** per reported run: a short daily summary and a detailed report
 
 <img src="./assets/pipeline.svg" alt="Pipeline: start a run, check that all 118 tests are found, run 4 shards in parallel, merge into one report, send a daily email and a detailed email" width="100%" />
+
+<details>
+<summary><b>🐞 The 7 defects I found</b></summary>
+<br/>
+
+| ID | What goes wrong | Why it matters |
+| --- | --- | --- |
+| **KD-02** | An order can be completed with an **empty cart** | Invalid orders |
+| **KD-06** | After logout, the next user **sees the previous user's cart** | Privacy |
+| **KD-07** | An order can be completed **without customer information** | Nowhere to deliver |
+| **KD-04** | Checkout accepts names made **only of spaces** | Bad data |
+| **KD-05** | An "ITEM NOT FOUND" product can be added, then the overview is **blank** | Checkout is blocked |
+| **KD-01** | Item total shows `$57.980000000000004` | Rounding error |
+| **KD-03** | Reset empties the cart, but products still show "Remove" | Confusing screen |
+
+</details>
 
 <details>
 <summary><b>Framework architecture</b></summary>
@@ -111,28 +116,11 @@ test("SD-TC-014-02 | Checkout is not possible with an empty cart @p1 @checkout",
 
 </details>
 
-`Playwright` `JavaScript` `GitHub Actions` `Page Object Model` `Nodemailer`
+<details>
+<summary><b>🧱 More public projects</b></summary>
+<br/>
 
-### 🏬 [Demoblaze Automation Suite](https://github.com/kapilprajapati-sdet/Playwright-automation-suite)
-
-12 end-to-end tests for login, product, cart and order flows. They run on **Chromium, Firefox and WebKit** on every push and pull request, and save a trace, screenshot and video when a test fails.
-
-`Playwright` `JavaScript` `GitHub Actions` `Page Object Model`
-
-### 🏢 Automation at GeoWGS84 Corp
-
-This code is private, so here is what I work on instead of a link.
-
-| Project | What I do |
-| --- | --- |
-| **MrSID Viewer extension** | Playwright tests for a Chrome extension, run in parallel shards on GitHub Actions, with email reports that include logs, screenshots and videos |
-| **GeoWGS84.AI** | Test automation for the web platform |
-| **UAVSphere** | Test automation for the web application |
-| **Datastore** | Test automation for the web application |
-
-### 🧱 Development projects
-
-Building apps helps me understand where they break.
+**[Demoblaze Automation Suite](https://github.com/kapilprajapati-sdet/Playwright-automation-suite):** 12 end-to-end tests on Chromium, Firefox and WebKit, run on every push and pull request.
 
 | Project | What it is | Built with |
 | --- | --- | --- |
@@ -140,39 +128,15 @@ Building apps helps me understand where they break.
 | [BlockDrive](https://github.com/kapilprajapati-sdet/Block-Drive) | Car rental web app with maps, tested across Chrome, Firefox and Edge | Next.js, React, Firebase, Mapbox |
 | [KnowledgeSeek](https://github.com/kapilprajapati-sdet/knowledgeseek) | Notes, books and exam papers for SVVV students | Next.js, React |
 
-## 🐞 Defects I found
-
-All seven were found on SauceDemo with the normal test user, and each one is checked again in every full run.
-
-| ID | What goes wrong | Why it matters |
-| --- | --- | --- |
-| **KD-02** | An order can be completed with an **empty cart** | Invalid orders |
-| **KD-06** | After logout, the next user **sees the previous user's cart** | Privacy |
-| **KD-07** | An order can be completed **without customer information** | Nowhere to deliver |
-| **KD-04** | Checkout accepts names made **only of spaces** | Bad data |
-| **KD-05** | An "ITEM NOT FOUND" product can be added, then the overview is **blank** | Checkout is blocked |
-| **KD-01** | Item total shows `$57.980000000000004` | Rounding error |
-| **KD-03** | Reset empties the cart, but products still show "Remove" | Confusing screen |
-
-## 💼 Experience
-
-| Role | Company | Period |
-| --- | --- | --- |
-| **Jr. SDET** | GeoWGS84 Corp | Dec 2025 – Present |
-| **QA Engineer Intern** | ACORE IT HUB Pvt. Ltd. | Nov 2025 – Dec 2025 |
-| **Frontend & QA Intern** | Allsoft Solutions | Feb 2023 – Apr 2023 |
-
-**What I test at GeoWGS84 Corp**
-
-| Product | Type | Platform |
-| --- | --- | --- |
-| GeoExpress | Raster and LiDAR compression | Windows, Linux |
-| Express Server | Imagery server (WMS, WMTS) | Windows, Linux |
-| GeoViewer | Desktop application | Windows |
-| GeoWGS84.AI, UAVSphere, Datastore | Web applications, automated | Web |
-| MrSID Viewer | Chrome extension, automated | Browser |
+</details>
 
 ## 🛠️ Skills
+
+<img src="./assets/tools.svg" alt="Moving list of tools. The table below has the same information as text." width="100%" />
+
+<details>
+<summary><b>Full list</b></summary>
+<br/>
 
 | Area | Tools and skills |
 | --- | --- |
@@ -184,6 +148,16 @@ All seven were found on SauceDemo with the normal test user, and each one is che
 | **Testing types** | Functional, regression, smoke, integration, end-to-end, cross-browser, UAT |
 | **Tools and process** | JIRA, Git, Linux command line, Agile Scrum |
 | **Also used** | React, Next.js, Spring Boot, Node.js, Docker, Claude |
+
+</details>
+
+## 💼 Experience
+
+| Role | Company | Period |
+| --- | --- | --- |
+| **Jr. SDET** | GeoWGS84 Corp | Dec 2025 – Present |
+| **QA Engineer Intern** | ACORE IT HUB Pvt. Ltd. | Nov 2025 – Dec 2025 |
+| **Frontend & QA Intern** | Allsoft Solutions | Feb 2023 – Apr 2023 |
 
 ## 🎓 Education and certifications
 
@@ -209,13 +183,6 @@ All seven were found on SauceDemo with the normal test user, and each one is che
 
 <div align="center">
 
-<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=kapilprajapati-sdet&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" height="165" />
-<img src="https://streak-stats.demolab.com?user=kapilprajapati-sdet&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" height="165" />
-
-</div>
-
-<div align="center">
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kapilprajapati-sdet/kapilprajapati-sdet/output/github-contribution-grid-snake-dark.svg" />
   <img src="https://raw.githubusercontent.com/kapilprajapati-sdet/kapilprajapati-sdet/output/github-contribution-grid-snake.svg" alt="Animated snake moving across Kapil's GitHub contribution graph" width="100%" />
@@ -229,7 +196,15 @@ All seven were found on SauceDemo with the normal test user, and each one is che
 
 **Hiring for SDET, QA Automation or GIS QA? I'd like to hear from you.**
 
-[![Email me](https://img.shields.io/badge/Email_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kapilprajapati0403@gmail.com)
+Write to `kapilprajapati0403@gmail.com`, or pick where to open a new email:
+
+[![Write in Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=kapilprajapati0403@gmail.com&su=Hello%20Kapil)
+[![Write in Outlook](https://img.shields.io/badge/Outlook-0078D4?style=for-the-badge)](https://outlook.live.com/mail/0/deeplink/compose?to=kapilprajapati0403@gmail.com&subject=Hello%20Kapil)
+[![Write in your mail app](https://img.shields.io/badge/Mail_app-475569?style=for-the-badge)](mailto:kapilprajapati0403@gmail.com?subject=Hello%20Kapil)
 [![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/kapilprajapati-sdet)
 
 </div>
+
+<img src="./assets/footer.svg" alt="" width="100%" />
+
+<img src="./assets/footer.svg" alt="If it can break, I want to break it first." width="100%" />
