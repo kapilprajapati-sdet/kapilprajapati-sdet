@@ -1,360 +1,235 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A5F,100:38BDF8&height=220&section=header&text=KAPIL%20PRAJAPATI&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=QA%20Engineer%20%7C%20SDET%20%7C%20Playwright%20Automation%20Specialist&descSize=18&descColor=BAE6FD&descAlignY=60" width="100%" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&lines=🐛+Breaking+software+so+users+don't+have+to;🔍+If+it+can+break%2C+I+will+find+it+first;⚡+Playwright+%7C+Selenium+%7C+Postman+%7C+CI%2FCD;🧪+Manual+%26+Automation+Testing+%7C+API+%26+UI;🌍+Geospatial+App+Testing+%7C+Agile+Teams;🤖+AI-Assisted+Dev+%7C+Claude+AI+%7C+GitHub+Actions;🎯+Quality+isn't+an+act+—+it's+a+habit" alt="Typing SVG" />
-</p>
+<img src="./assets/hero.svg" alt="Kapil Prajapati, SDET and QA automation engineer. Animated map being scanned and checked." width="100%" />
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/kapilprajapati-sdet">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:kapilprajapati0403@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/kapilprajapati-sdet">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=kapilprajapati-sdet&style=for-the-badge&color=38BDF8&label=Profile+Views" />
-</p>
+**I build Playwright test suites and test GIS software across web, desktop and server.**
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,2,5,30&height=3" width="100%" />
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/kapilprajapati-sdet)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kapilprajapati0403@gmail.com)
+[![SauceDemo suite](https://img.shields.io/badge/See_my_best_project-2EAD33?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kapilprajapati-sdet/saucedemo-playwright-automation)
 
+[About](#-about-me) · [What I can do](#-what-i-can-do) · [Projects](#-featured-projects) · [Defects](#-defects-i-found) · [Work](#-experience) · [Skills](#%EF%B8%8F-skills) · [Contact](#-contact)
+
+</div>
+
+## 👋 About me
+
+I'm a **Jr. SDET at GeoWGS84 Corp**, based in Madhya Pradesh, India. I test the LizardTech GIS products and automate the company's web applications.
+
+- 🎭 **Automation:** Playwright with JavaScript, page objects, parallel runs in GitHub Actions
+- 🗺️ **Domain:** raster imagery, MrSID, GeoJSON, Shapefile, OGC services (WMS, WMTS)
+- 🧑‍💻 **Background:** Computer Science and full stack development, so I understand the code I test
+- 🌱 **Learning now:** performance testing with JMeter, and deeper GIS knowledge
+
+> [!NOTE]
+> **Open to SDET, QA Automation and GIS QA roles.** The quickest way to reach me is [email](mailto:kapilprajapati0403@gmail.com).
+
+## ⚡ What I can do
+
+| Skill | Where I have used it |
+| --- | --- |
+| 🎭 **Build a test framework from zero** | SauceDemo suite: page objects, locators, fixtures and test data in separate layers |
+| 🚀 **Make a suite run in parallel** | GitHub Actions pipeline that plans up to 4 shards and merges the results |
+| 📧 **Report to different readers** | A short daily summary for a manager, and a detailed report with logs, screenshots and videos for testers |
+| 🐞 **Find and prove defects** | 7 defects in SauceDemo, each with its own repeatable test |
+| 🧩 **Test browser extensions** | MrSID Viewer Chrome extension |
+| 🗺️ **Test GIS software** | Raster compression, imagery server, coordinate systems and map projections |
+| 🖥️ **Test from the command line** | GeoExpress regression tests on Linux, compared with approved baselines |
+| 🔌 **Test APIs and data** | REST endpoints in Postman, data checks in SQL |
+| 🤖 **Work with AI tools** | Claude for framework design and test automation |
+
+## 🚀 Featured projects
+
+### 🛒 [SauceDemo Automation Suite](https://github.com/kapilprajapati-sdet/saucedemo-playwright-automation)
+
+End-to-end tests for an online shop, from login to the PDF receipt.
+
+| Tests | Spec files | Parallel shards | Defects found |
+| :-: | :-: | :-: | :-: |
+| **118** | **15** | **4** | **7** |
+
+<div align="center">
+<img src="./assets/test-suite.gif" alt="Terminal animation listing the 11 smoke tests, then all 118 tests in 15 spec files" width="90%" />
+<br/><sub>Test names and counts come from the suite's own <code>--list</code> output.</sub>
+</div>
+
+**Features**
+
+- 🎯 **Run only what you need** by priority, area or test ID: `@smoke`, `@p0`, `@checkout`, `SD-TC-007-02`
+- 👀 **Live step bar** in the browser shows the test ID, the current step and a coloured frame around each element
+- 🟡 **"Passed with warning" status** keeps known defects visible without hiding new failures
+- 📹 **Evidence when a test fails:** logs, screenshot, video and Playwright trace
+- 📱 **Four screen sizes**, down to a 390 × 844 phone
+- 📧 **Two automatic emails** after each reported run: a daily summary and a detailed report
+
+**How the pipeline works**
+
+<img src="./assets/pipeline.svg" alt="Pipeline: start a run, check that all 118 tests are found, run 4 shards in parallel, merge into one report, send a daily email and a detailed email" width="100%" />
+
+<details>
+<summary><b>Framework architecture</b></summary>
 <br/>
 
-## 🧬 Who Am I?
+Each layer has one job, so a change on the site is usually fixed in one file.
 
-<img align="right" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="260" />
-
-```yaml
-Name     : Kapil Prajapati
-Role     : QA Engineer / SDET
-Location : Dewas, Madhya Pradesh 🇮🇳
-Current  : GeoWGS84 Corp — QA Engineer
-Stack    : Playwright · Selenium · Postman · JIRA
-CI/CD    : GitHub Actions (live in production ✅)
-
-Mindset  : "If it can break, I want to
-            break it first."
+```mermaid
+flowchart TB
+  T["tests<br/>what is tested"] --> P["pages<br/>how it is done"]
+  T --> D["fixtures<br/>session, users, products"]
+  P --> L["locators<br/>where elements are"]
+  P --> U["utils<br/>logs, step bar, warnings"]
+  U --> R["reporter<br/>emails and CI summaries"]
 ```
 
-> 🎯 I approach testing the way developers approach code — **systematically**, with a full understanding of how systems are built and exactly where they're most likely to fail.
+</details>
 
-- 🔍 **Defect hunter** — manual & Playwright automation testing in production sprints
-- ⚡ **Playwright (JS) + POM architecture** — 12 E2E tests, multi-browser, CI/CD integrated
-- 🌐 **REST API validation** with Postman — schemas, status codes, edge cases
-- 🗺️ Tested **geospatial applications** — map rendering, coordinate accuracy, location features
-- 🧑‍💻 **Dev background** (Java, React, Spring Boot) — I understand the code I test
-- 🤖 **AI-assisted QA workflows** using Claude AI for framework design & automation
-- 🤝 Collaborative in **Agile/Scrum** sprint cycles with daily dev collaboration
-- 📚 Always learning — Advanced Playwright patterns
-
-<br clear="right"/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,2,5,30&height=3" width="100%" />
-
+<details>
+<summary><b>Code sample: a test that proves a real defect</b></summary>
 <br/>
 
-## 🛠️ Tech Arsenal
+```js
+test("SD-TC-014-02 | Checkout is not possible with an empty cart @p1 @checkout", async ({ cartPage, checkoutPage }) => {
+  let completed = false;
 
-### 🧪 Testing & QA
+  await test.step("Step 1: Try to order with an empty cart", async () => {
+    await cartPage.open();
+    await cartPage.assertItems([]);
+    if (await cartPage.locators.checkoutBtn.isEnabled()) {
+      await cartPage.checkout();
+      await checkoutPage.submitInfo();
+      await checkoutPage.finish();
+      await checkoutPage.assertComplete();
+      completed = true;
+    }
+  });
 
-<p>
-  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" />
-  <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
-  <img src="https://img.shields.io/badge/JIRA-0052CC?style=for-the-badge&logo=jira&logoColor=white" />
-  <img src="https://img.shields.io/badge/Manual%20Testing-6366F1?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
-</p>
-
-### 🎯 Test Types I Cover
-
-<p>
-  <img src="https://img.shields.io/badge/Functional-22C55E?style=flat-square" />
-  <img src="https://img.shields.io/badge/Regression-3B82F6?style=flat-square" />
-  <img src="https://img.shields.io/badge/Smoke-EF4444?style=flat-square" />
-  <img src="https://img.shields.io/badge/Sanity-F59E0B?style=flat-square" />
-  <img src="https://img.shields.io/badge/Integration-8B5CF6?style=flat-square" />
-  <img src="https://img.shields.io/badge/End--to--End-06B6D4?style=flat-square" />
-  <img src="https://img.shields.io/badge/UI%20Testing-EC4899?style=flat-square" />
-  <img src="https://img.shields.io/badge/Cross--Browser-F97316?style=flat-square" />
-  <img src="https://img.shields.io/badge/API%20Validation-10B981?style=flat-square" />
-</p>
-
-### 💻 Languages
-
-<p>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-</p>
-
-### 🌐 Web Technologies
-
-<p>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-</p>
-
-### ⚙️ Tools & DevOps
-
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
-  <img src="https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipse&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Claude%20AI-191919?style=for-the-badge&logo=anthropic&logoColor=white" />
-</p>
-
-### 📐 Methodologies
-
-<p>
-  <img src="https://img.shields.io/badge/Agile%20%7C%20Scrum-009FDA?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/Page%20Object%20Model-6366F1?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/SDLC-8B5CF6?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/STLC-06B6D4?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,2,5,30&height=3" width="100%" />
-
-<br/>
-
-## 💼 Experience Snapshot
-
-<table>
-  <tr>
-    <td>🏢</td>
-    <td><b>GeoWGS84 Corp</b> — QA Engineer</td>
-    <td><code>Dec 2025 – Present</code></td>
-  </tr>
-  <tr>
-    <td></td>
-    <td colspan="2">Manual + Playwright automation for geospatial web apps · JIRA defect tracking · Cross-browser testing · SQL data validation · Regression & integration testing across sprints</td>
-  </tr>
-  <tr><td colspan="3"><br/></td></tr>
-  <tr>
-    <td>🏢</td>
-    <td><b>Acore IT Hub Pvt. Ltd.</b> — QA Engineer</td>
-    <td><code>Nov – Dec 2025</code></td>
-  </tr>
-  <tr>
-    <td></td>
-    <td colspan="2">Functional, regression & integration testing · Test case design from business requirements · Defect lifecycle management · UI & cross-browser validation</td>
-  </tr>
-  <tr><td colspan="3"><br/></td></tr>
-  <tr>
-    <td>🏢</td>
-    <td><b>Allsoft Solutions</b> — Frontend & QA Intern</td>
-    <td><code>Feb – Apr 2023</code></td>
-  </tr>
-  <tr>
-    <td></td>
-    <td colspan="2">REST API testing with Postman · Smoke, functional & regression testing · React.js frontend development · JIRA defect tracking · Full product lifecycle (dev → QA)</td>
-  </tr>
-</table>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,2,5,30&height=3" width="100%" />
-
-<br/>
-
-## 🚀 Featured Projects
-
-<table>
-  <tr>
-    <td width="100%">
-      <h3>🤖 Playwright Automation Framework with CI/CD — DemoBlaze Testing Suite</h3>
-      <p>
-        <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" />
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-        <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
-        <img src="https://img.shields.io/badge/Page%20Object%20Model-6366F1?style=flat-square" />
-        <img src="https://img.shields.io/badge/Claude%20AI-191919?style=flat-square&logo=anthropic&logoColor=white" />
-      </p>
-      <p>
-        Portfolio-ready E2E automation framework for the DemoBlaze e-commerce app. Built with POM architecture and full CI/CD integration via GitHub Actions.
-      </p>
-      <ul>
-        <li>✅ <b>12 end-to-end automated test cases</b> — login, signup, cart, product validation, navigation & checkout flows</li>
-        <li>🏗️ <b>Page Object Model (POM)</b> architecture for scalability and maintainability</li>
-        <li>🌐 <b>Multi-browser execution</b> — Chromium, Firefox & WebKit</li>
-        <li>🔁 <b>GitHub Actions CI pipeline</b> — auto-triggered on push & pull requests</li>
-        <li>📊 <b>HTML + JUnit reporting</b> with screenshots, videos & trace capture on failures</li>
-        <li>🛡️ Stable locators, smart waits & assertions — reduced flaky test execution</li>
-        <li>🤖 <b>AI-assisted development</b> with Claude AI — framework setup, structure & automation design</li>
-      </ul>
-      <p>
-        <a href="https://github.com/kapilprajapati-sdet/Playwright-automation-suite">
-          <img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" />
-        </a>
-      </p>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-<table>
-  <tr>
-    <td width="50%">
-      <h3 align="center">🌐 FreelanceSphere</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-        <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
-        <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" />
-        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-      </p>
-      <p>
-        🧪 Full QA coverage — functional, regression & API testing<br/>
-        🔌 Validated 15+ REST API endpoints via Postman<br/>
-        🗄️ SQL queries for backend data integrity verification<br/>
-        📝 Defect documentation & automation improvement recommendations
-      </p>
-      <p align="center">
-        <a href="https://github.com/kapilprajapati-sdet/FreelanceSphere">
-          <img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" />
-        </a>
-      </p>
-    </td>
-    <td width="50%">
-      <h3 align="center">🚗 BlockDrive</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-        <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" />
-      </p>
-      <p>
-        🚗 Car rental system — built & tested end-to-end<br/>
-        🧪 Functional, regression & API testing coverage<br/>
-        🌐 Cross-browser UI validation (Chrome, Firefox, Edge)<br/>
-        🔍 Dev knowledge leveraged for smarter test case design
-      </p>
-      <p align="center">
-        <a href="https://github.com/kapilprajapati-sdet/Block-Drive">
-          <img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" />
-        </a>
-      </p>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,2,5,30&height=3" width="100%" />
-
-<br/>
-
-## 🎓 Education & Certifications
-
-🎓 **PG-DAC** — Centre for Development of Advanced Computing (C-DAC), Pune · `2024–2025`  
-🎓 **B.Tech CSE** — Shri Vaishnav Vidyapeeth Vishwavidyalaya (SVVV), Indore · `2019–2023` · CGPA: 7.77/10
-
-<br/>
-
-**Certifications:**
-
-<p>
-  <a href="https://verify.skilljar.com/c/5ovud8a3mb9c">
-    <img src="https://img.shields.io/badge/AI%20Capabilities%20and%20Limitations-191919?style=flat-square&logo=anthropic&logoColor=white" />
-  </a>
-  <a href="https://verify.skilljar.com/c/nst2xmxm7spe">
-    <img src="https://img.shields.io/badge/AI%20Fluency%20for%20Students-191919?style=flat-square&logo=anthropic&logoColor=white" />
-  </a>
-  <a href="https://verify.skilljar.com/c/3ef98n22fgkb">
-    <img src="https://img.shields.io/badge/Claude%20101-191919?style=flat-square&logo=anthropic&logoColor=white" />
-  </a>
-  <a href="https://verify.skilljar.com/c/3mvemwgca52c">
-    <img src="https://img.shields.io/badge/Claude%20Code%20in%20Action-191919?style=flat-square&logo=anthropic&logoColor=white" />
-  </a>
-  <a href="https://verify.skilljar.com/c/xzg4r4tj42ho">
-    <img src="https://img.shields.io/badge/Introduction%20to%20Claude%20Cowork-191919?style=flat-square&logo=anthropic&logoColor=white" />
-  </a>
-  <a href="https://www.credly.com/badges/65de9e9d-2904-4025-a05c-0029e9618148?source=linked_in_profile">
-    <img src="https://img.shields.io/badge/IBM%20Design%20Thinking-054ADA?style=flat-square&logo=ibm&logoColor=white" />
-  </a>
-  <img src="https://img.shields.io/badge/TCS%20iON%20Career%20Edge-2C3E80?style=flat-square&logo=tcs&logoColor=white" />
-  <img src="https://img.shields.io/badge/EDUCBA%20Web%20Dev-EE3B3B?style=flat-square&logoColor=white" />
-</p>
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,2,5,30&height=3" width="100%" />
-
-<br/>
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=kapilprajapati-sdet&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=BAE6FD" width="48%" />
-  <img src="https://streak-stats.demolab.com?user=kapilprajapati-sdet&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=F97316&currStreakLabel=38BDF8" width="48%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=kapilprajapati-sdet&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=BAE6FD" width="50%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kapilprajapati-sdet&theme=react-dark&bg_color=0D1117&color=38BDF8&line=6366F1&point=F97316&hide_border=true" width="95%" />
-</p>
-
-<br/>
-
-## 🐍 Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/kapilprajapati-sdet/kapilprajapati-sdet/output/github-contribution-grid-snake-dark.svg" />
-</p>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,2,5,30&height=3" width="100%" />
-
-<br/>
-
-## 🎯 Currently Working On
-
-```
-🔄  Expanding Playwright automation at GeoWGS84 Corp
-🔗  CI/CD pipeline live with GitHub Actions ✅
-🌱  Exploring performance testing with JMeter
-🤖  Leveraging AI tools (Claude AI) for smarter QA workflows
-🤝  Open to QA Intern · SDET Intern · Automation Testing Intern roles
+  await test.step("Step 2: Verify the order was refused", async () => {
+    await reportKnownDefect("KD-02", "An order with no products can be completed", completed);
+  });
+});
 ```
 
+</details>
+
+`Playwright` `JavaScript` `GitHub Actions` `Page Object Model` `Nodemailer`
+
+### 🏬 [Demoblaze Automation Suite](https://github.com/kapilprajapati-sdet/Playwright-automation-suite)
+
+12 end-to-end tests for login, product, cart and order flows. They run on **Chromium, Firefox and WebKit** on every push and pull request, and save a trace, screenshot and video when a test fails.
+
+`Playwright` `JavaScript` `GitHub Actions` `Page Object Model`
+
+### 🏢 Automation at GeoWGS84 Corp
+
+This code is private, so here is what I work on instead of a link.
+
+| Project | What I do |
+| --- | --- |
+| **MrSID Viewer extension** | Playwright tests for a Chrome extension, run in parallel shards on GitHub Actions, with email reports that include logs, screenshots and videos |
+| **GeoWGS84.AI** | Test automation for the web platform |
+| **UAVSphere** | Test automation for the web application |
+| **Datastore** | Test automation for the web application |
+
+### 🧱 Development projects
+
+Building apps helps me understand where they break.
+
+| Project | What it is | Built with |
+| --- | --- | --- |
+| [FreelanceSphere](https://github.com/kapilprajapati-sdet/FreelanceSphere) | C-DAC project. Post projects, bid on them and hire freelancers. I also checked 15+ REST endpoints in Postman. | Java, Spring Boot, Hibernate, React, MySQL |
+| [BlockDrive](https://github.com/kapilprajapati-sdet/Block-Drive) | Car rental web app with maps, tested across Chrome, Firefox and Edge | Next.js, React, Firebase, Mapbox |
+| [KnowledgeSeek](https://github.com/kapilprajapati-sdet/knowledgeseek) | Notes, books and exam papers for SVVV students | Next.js, React |
+
+## 🐞 Defects I found
+
+All seven were found on SauceDemo with the normal test user, and each one is checked again in every full run.
+
+| ID | What goes wrong | Why it matters |
+| --- | --- | --- |
+| **KD-02** | An order can be completed with an **empty cart** | Invalid orders |
+| **KD-06** | After logout, the next user **sees the previous user's cart** | Privacy |
+| **KD-07** | An order can be completed **without customer information** | Nowhere to deliver |
+| **KD-04** | Checkout accepts names made **only of spaces** | Bad data |
+| **KD-05** | An "ITEM NOT FOUND" product can be added, then the overview is **blank** | Checkout is blocked |
+| **KD-01** | Item total shows `$57.980000000000004` | Rounding error |
+| **KD-03** | Reset empties the cart, but products still show "Remove" | Confusing screen |
+
+## 💼 Experience
+
+| Role | Company | Period |
+| --- | --- | --- |
+| **Jr. SDET** | GeoWGS84 Corp | Dec 2025 – Present |
+| **QA Engineer Intern** | ACORE IT HUB Pvt. Ltd. | Nov 2025 – Dec 2025 |
+| **Frontend & QA Intern** | Allsoft Solutions | Feb 2023 – Apr 2023 |
+
+**What I test at GeoWGS84 Corp**
+
+| Product | Type | Platform |
+| --- | --- | --- |
+| GeoExpress | Raster and LiDAR compression | Windows, Linux |
+| Express Server | Imagery server (WMS, WMTS) | Windows, Linux |
+| GeoViewer | Desktop application | Windows |
+| GeoWGS84.AI, UAVSphere, Datastore | Web applications, automated | Web |
+| MrSID Viewer | Chrome extension, automated | Browser |
+
+## 🛠️ Skills
+
+| Area | Tools and skills |
+| --- | --- |
+| **Automation** | Playwright, Selenium WebDriver, Page Object Model, data-driven testing |
+| **API and data** | Postman, REST APIs, SQL, MySQL, SQL Server |
+| **CI/CD and reports** | GitHub Actions, sharding, HTML, JUnit and Allure reports |
+| **Languages** | JavaScript, Java, SQL |
+| **GIS** | QGIS, AutoCAD Map 3D, Civil 3D, MrSID, GeoJSON, Shapefile |
+| **Testing types** | Functional, regression, smoke, integration, end-to-end, cross-browser, UAT |
+| **Tools and process** | JIRA, Git, Linux command line, Agile Scrum |
+| **Also used** | React, Next.js, Spring Boot, Node.js, Docker, Claude |
+
+## 🎓 Education and certifications
+
+- **PG-Diploma in Advanced Computing (PG-DAC)**, C-DAC Pune, 2024 – 2025
+- **B.Tech, Computer Science and Engineering**, SVVV Indore, 2019 – 2023, CGPA 7.77 / 10
+
+<details>
+<summary><b>Certifications</b></summary>
 <br/>
 
-## 📬 Let's Connect
+- [Claude Code in Action](https://verify.skilljar.com/c/3mvemwgca52c), Anthropic
+- [AI Fluency for Students](https://verify.skilljar.com/c/nst2xmxm7spe), Anthropic
+- [AI Capabilities and Limitations](https://verify.skilljar.com/c/5ovud8a3mb9c), Anthropic
+- [Claude 101](https://verify.skilljar.com/c/3ef98n22fgkb), Anthropic
+- [Introduction to Claude Cowork](https://verify.skilljar.com/c/xzg4r4tj42ho), Anthropic
+- [Enterprise Design Thinking](https://www.credly.com/badges/65de9e9d-2904-4025-a05c-0029e9618148), IBM
+- Career Edge, TCS iON
+- Web Development, EDUCBA
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/kapilprajapati-sdet">
-    <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="mailto:kapilprajapati0403@gmail.com">
-    <img src="https://img.shields.io/badge/Send%20a%20Mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/kapilprajapati-sdet/Playwright-automation-suite">
-    <img src="https://img.shields.io/badge/View%20My%20Automation%20Repo-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+</details>
 
-<p align="center">
-  <i>🎯 Open to QA Intern · SDET Intern · Automation Testing Intern · Software Testing Intern roles</i>
-</p>
+## 📊 GitHub activity
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,100:6366F1&height=130&section=footer&animation=fadeIn" width="100%" />
-</p>
+<div align="center">
+
+<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=kapilprajapati-sdet&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" height="165" />
+<img src="https://streak-stats.demolab.com?user=kapilprajapati-sdet&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" height="165" />
+
+</div>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kapilprajapati-sdet/kapilprajapati-sdet/output/github-contribution-grid-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/kapilprajapati-sdet/kapilprajapati-sdet/output/github-contribution-grid-snake.svg" alt="Animated snake moving across Kapil's GitHub contribution graph" width="100%" />
+</picture>
+
+</div>
+
+## 📬 Contact
+
+<div align="center">
+
+**Hiring for SDET, QA Automation or GIS QA? I'd like to hear from you.**
+
+[![Email me](https://img.shields.io/badge/Email_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kapilprajapati0403@gmail.com)
+[![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/kapilprajapati-sdet)
+
+</div>
