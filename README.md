@@ -2,26 +2,19 @@
 
 <img src="./assets/hero.svg" alt="Kapil Prajapati, SDET and QA automation engineer. A drone scans a 3D terrain and each checked point gets a green tick." width="100%" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/kapilprajapati-sdet)
-[![Write in Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=kapilprajapati0403@gmail.com&su=Hello%20Kapil)
-[![Write in Outlook](https://img.shields.io/badge/Outlook-0078D4?style=for-the-badge)](https://outlook.live.com/mail/0/deeplink/compose?to=kapilprajapati0403@gmail.com&subject=Hello%20Kapil)
-[![Write in your mail app](https://img.shields.io/badge/Mail_app-475569?style=for-the-badge)](mailto:kapilprajapati0403@gmail.com?subject=Hello%20Kapil)
+<a href="mailto:kapilprajapati0403@gmail.com"><img src="./assets/btn-email.svg" alt="Email me" height="44" /></a>
+&nbsp;
+<a href="https://www.linkedin.com/in/kapilprajapati-sdet"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="44" /></a>
 
-[My work](#-what-i-automate-and-test) · [How I test](#-how-i-test) · [Public sample](#-a-sample-you-can-open) · [Skills](#%EF%B8%8F-skills) · [Contact](#-contact)
+[What I can test](#-what-i-can-test) · [How I test](#-how-i-test) · [Automation projects](#-automation-projects) · [Personal projects](#-personal-projects) · [Skills](#%EF%B8%8F-skills) · [Contact](#-contact)
 
 </div>
 
-I'm a **Jr. SDET at GeoWGS84 Corp** in Madhya Pradesh, India. I automate web applications and a Chrome extension, and I test GIS software on Windows and Linux.
+I'm a **Jr. SDET** from Madhya Pradesh, India. I enjoy building test automation, learning how GIS software works, and finding the bug before a user does.
 
-> [!NOTE]
-> **Open to SDET, QA Automation and GIS QA roles.** See [how to reach me](#-contact).
+## 🧭 What I can test
 
-## 🏢 What I automate and test
-
-<img src="./assets/work-map.svg" alt="Automated: GeoWGS84.AI, UAVSphere, Datastore and the MrSID Viewer Chrome extension. Tested: GeoExpress, Express Server and GeoViewer." width="100%" />
-
-> [!IMPORTANT]
-> **My most advanced automation is private.** It belongs to my company, so I can't share its code, screens or results. The animations below show how I work, using made-up examples. I'm happy to talk through my approach in an interview.
+<img src="./assets/skill-map.svg" alt="Automation: web apps, browser extensions, APIs and data, CI pipelines. GIS software testing: desktop GIS, imagery servers, command line." width="100%" />
 
 ## 🔬 How I test
 
@@ -36,9 +29,18 @@ I'm a **Jr. SDET at GeoWGS84 Corp** in Madhya Pradesh, India. I automate web app
 
 </div>
 
-## 🔓 A sample you can open
+## 💡 What I have learned
 
-I built [**SauceDemo Automation Suite**](https://github.com/kapilprajapati-sdet/saucedemo-playwright-automation) on a public practice shop, so you can read my code and run it yourself.
+- **Keep tests independent.** Only then can they run in parallel without breaking each other.
+- **Compare with an approved baseline.** It shows quickly what a new build has changed.
+- **Write each report for its reader.** A manager needs the totals, a tester needs the logs and the video.
+- **Never hide a known defect.** Keep it visible as a warning, so new failures still stand out.
+
+## 🎭 Automation projects
+
+### [SauceDemo Automation Suite](https://github.com/kapilprajapati-sdet/saucedemo-playwright-automation)
+
+End-to-end tests for a public practice shop, from login to the PDF receipt.
 
 | Tests | Spec files | Parallel shards | Defects found |
 | :-: | :-: | :-: | :-: |
@@ -116,19 +118,24 @@ test("SD-TC-014-02 | Checkout is not possible with an empty cart @p1 @checkout",
 
 </details>
 
-<details>
-<summary><b>🧱 More public projects</b></summary>
-<br/>
+### [Demoblaze Automation Suite](https://github.com/kapilprajapati-sdet/Playwright-automation-suite)
 
-**[Demoblaze Automation Suite](https://github.com/kapilprajapati-sdet/Playwright-automation-suite):** 12 end-to-end tests on Chromium, Firefox and WebKit, run on every push and pull request.
+12 end-to-end tests for login, product, cart and order flows. They run on **Chromium, Firefox and WebKit** on every push and pull request.
 
-| Project | What it is | Built with |
-| --- | --- | --- |
-| [FreelanceSphere](https://github.com/kapilprajapati-sdet/FreelanceSphere) | C-DAC project. Post projects, bid on them and hire freelancers. I also checked 15+ REST endpoints in Postman. | Java, Spring Boot, Hibernate, React, MySQL |
-| [BlockDrive](https://github.com/kapilprajapati-sdet/Block-Drive) | Car rental web app with maps, tested across Chrome, Firefox and Edge | Next.js, React, Firebase, Mapbox |
-| [KnowledgeSeek](https://github.com/kapilprajapati-sdet/knowledgeseek) | Notes, books and exam papers for SVVV students | Next.js, React |
+## 🧱 Personal projects
 
-</details>
+I also build apps, which helps me understand where they break. Click a card to open the code.
+
+<div align="center">
+
+<a href="https://github.com/kapilprajapati-sdet/FreelanceSphere"><img src="./assets/project-freelancesphere.svg" alt="FreelanceSphere: post projects, receive bids and hire freelancers. Java, Spring Boot, React, MySQL." width="49%" /></a>
+<a href="https://github.com/kapilprajapati-sdet/Block-Drive"><img src="./assets/project-blockdrive.svg" alt="BlockDrive: car rental and ride booking with maps. Next.js, React, Mapbox, Firebase." width="49%" /></a>
+<a href="https://github.com/kapilprajapati-sdet/knowledgeseek"><img src="./assets/project-knowledgeseek.svg" alt="KnowledgeSeek: notes, books and exam papers for students. PHP, CodeIgniter, SQL." width="49%" /></a>
+<a href="https://github.com/kapilprajapati-sdet/Weather-Web-App"><img src="./assets/project-weather.svg" alt="Weather App: live weather and daily forecast. JavaScript, OpenWeather API." width="49%" /></a>
+<a href="https://github.com/kapilprajapati-sdet/Sparks-Foundation-Internship-Project-Basic-Banking-System"><img src="./assets/project-banking.svg" alt="Basic Banking System: transfer money between users and see the history. PHP, MySQL." width="49%" /></a>
+<a href="https://github.com/kapilprajapati-sdet/BasicCalculator"><img src="./assets/project-calculator.svg" alt="Basic Calculator: web calculator with a Java Spring Boot backend." width="49%" /></a>
+
+</div>
 
 ## 🛠️ Skills
 
@@ -144,10 +151,10 @@ test("SD-TC-014-02 | Checkout is not possible with an empty cart @p1 @checkout",
 | **API and data** | Postman, REST APIs, SQL, MySQL, SQL Server |
 | **CI/CD and reports** | GitHub Actions, sharding, HTML, JUnit and Allure reports |
 | **Languages** | JavaScript, Java, SQL |
-| **GIS** | QGIS, AutoCAD Map 3D, Civil 3D, MrSID, GeoJSON, Shapefile |
+| **GIS** | QGIS, AutoCAD Map 3D, Civil 3D, GeoJSON, Shapefile |
 | **Testing types** | Functional, regression, smoke, integration, end-to-end, cross-browser, UAT |
 | **Tools and process** | JIRA, Git, Linux command line, Agile Scrum |
-| **Also used** | React, Next.js, Spring Boot, Node.js, Docker, Claude |
+| **Also used** | React, Next.js, Spring Boot, PHP, Node.js, Docker, Claude |
 
 </details>
 
@@ -194,17 +201,12 @@ test("SD-TC-014-02 | Checkout is not possible with an empty cart @p1 @checkout",
 
 <div align="center">
 
-**Hiring for SDET, QA Automation or GIS QA? I'd like to hear from you.**
+Want to talk about testing, automation or GIS? Write to `kapilprajapati0403@gmail.com`
 
-Write to `kapilprajapati0403@gmail.com`, or pick where to open a new email:
-
-[![Write in Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=kapilprajapati0403@gmail.com&su=Hello%20Kapil)
-[![Write in Outlook](https://img.shields.io/badge/Outlook-0078D4?style=for-the-badge)](https://outlook.live.com/mail/0/deeplink/compose?to=kapilprajapati0403@gmail.com&subject=Hello%20Kapil)
-[![Write in your mail app](https://img.shields.io/badge/Mail_app-475569?style=for-the-badge)](mailto:kapilprajapati0403@gmail.com?subject=Hello%20Kapil)
-[![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/kapilprajapati-sdet)
+<a href="mailto:kapilprajapati0403@gmail.com"><img src="./assets/btn-email.svg" alt="Email me" height="44" /></a>
+&nbsp;
+<a href="https://www.linkedin.com/in/kapilprajapati-sdet"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="44" /></a>
 
 </div>
-
-<img src="./assets/footer.svg" alt="" width="100%" />
 
 <img src="./assets/footer.svg" alt="If it can break, I want to break it first." width="100%" />
